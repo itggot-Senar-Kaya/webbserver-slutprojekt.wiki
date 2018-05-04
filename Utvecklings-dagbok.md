@@ -47,7 +47,7 @@ Till nästa gång måste jag fixa problem med registrering och login koden. Äve
 ## Vad har jag gjort?
 Idag har jag gjort klart mitt projekt, jag lyckades lösa buggar och skriva klart login och registrering. Jag gjorde också klart "notes" koden som det var mycket fel på från Todo projektet. Jag fixade också layouten, html och css. Projektet är helt klart nu. Det går att registrera sig och information lagras på databasen vilket jag inte kunde fixa igår. Notes lagras också nu på databasen. Det funkar också att "delete" notes.
 ## Vad var svårt?
-Det tog lång tid att lösa dessa buggar med "notes" då problemen var allt från halv färdig kod, till felstavningar med siffror och missade kolon. Att "delete" notes var väldigt jobbigt att lösa eftersom koden från todo var helt fel.
+Det tog lång tid att lösa dessa buggar med "notes" då problemen var allt från halv färdig kod, till felstavningar med siffror och missade kolon. "delete" notes var väldigt jobbigt att lösa eftersom koden från todo var helt fel.
 
 ## Vad ska jag göra till nästa gång?
 Är klar!
